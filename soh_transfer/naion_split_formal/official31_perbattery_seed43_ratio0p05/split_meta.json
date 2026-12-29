@@ -1,0 +1,9 @@
+{
+  "seed": 43,
+  "train_ratio": 0.05,
+  "split_mode": "per_battery_fewshot",
+  "train_num": 331,
+  "test_num": 6291,
+  "total": 6622,
+  "battery_num": 31
+}

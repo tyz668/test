@@ -1,0 +1,8 @@
+{
+  "cache_dir": "C:/Users/93676/Desktop/SOH-estimation-by-mata-learning-main/code/naion_cache_v2_official31",
+  "source_paths": {"NE":"D:/battery_data/NEall","NCA":"D:/battery_data/NCA","NCM":"D:/battery_data/NCM","NCM_NCA":"D:/battery_data/NCM_NCA"},
+  "source_capacity_scale": {"NE":1.1,"NCA":3500,"NCM":3500,"NCM_NCA":2510},
+  "source_seed":42,"seeds":[42,43,44,45,46],"epochs":100,"source_batch_size":8,"target_batch_size":8,
+  "learning_rate":0.0001,"weight_decay":0.000001,"cosine_factor":0.01,"jobs":1,"device":"cuda:0",
+  "model_options":{"d_model":64,"d_ff":128,"e_layers":2,"n_heads":4,"lstm_layers":2,"dropout":0.1}
+}
